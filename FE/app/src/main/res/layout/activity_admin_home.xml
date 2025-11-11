@@ -1,0 +1,35 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#121212"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <Button
+        android:id="@+id/btnManageProducts"
+        android:text="Quản lý sản phẩm"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#FFB300"
+        android:textColor="#000000"/>
+
+    <Button
+        android:id="@+id/btnManageOrders"
+        android:text="Quản lý đơn hàng"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#03DAC5"
+        android:textColor="#000000"/>
+
+    <Button
+        android:id="@+id/btnViewCart"
+        android:text="Giỏ hàng / Orders user"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#BB86FC"
+        android:textColor="#000000"/>
+
+</LinearLayout>
