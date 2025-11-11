@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@android:color/white"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Shopping Cart -->
+    <item
+        android:id="@+id/action_cart"
+        android:icon="@android:drawable/ic_menu_add"
+        android:title="Giỏ hàng"
+        app:showAsAction="ifRoom" />
+
+    <!-- Profile -->
+    <item
+        android:id="@+id/action_manage_products"
+        android:title="Quản lý sản phẩm"
+        app:showAsAction="never" />
+
+    <!-- My Orders -->
+    <item
+        android:id="@+id/action_orders"
+        android:title="Đơn hàng của tôi"
+        app:showAsAction="never" />
+
+    <!-- Logout -->
+    <item
+        android:id="@+id/action_logout"
+        android:title="Đăng xuất"
+        app:showAsAction="never" />
+
+</menu>

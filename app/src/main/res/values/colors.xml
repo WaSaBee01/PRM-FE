@@ -1,0 +1,9 @@
+<resources>
+    <color name="bg">#FAFAFA</color>
+    <color name="divider">#DDDDDD</color>
+    <color name="title">#7A7A7A</color>
+    <color name="title_dark">#222222</color>
+    <color name="text_secondary">#666666</color>
+    <color name="btn_dark">#212121</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

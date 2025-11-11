@@ -1,0 +1,25 @@
+<resources>
+    <!-- khung tổng -->
+    <dimen name="screen_pad">24dp</dimen>
+
+    <!-- header -->
+    <dimen name="top_icon_size">64dp</dimen>
+    <dimen name="gap_4">4dp</dimen>
+    <dimen name="gap_12">12dp</dimen>
+    <dimen name="gap_16">16dp</dimen>
+    <dimen name="gap_20">20dp</dimen>
+    <dimen name="gap_24">24dp</dimen>
+
+    <!-- card trong Figma: W=345, H≈437 -->
+    <dimen name="card_width">345dp</dimen>
+    <dimen name="card_min_height">437dp</dimen>
+    <dimen name="card_pad">16dp</dimen>
+    <dimen name="card_radius">8dp</dimen>
+
+    <!-- nút -->
+    <dimen name="btn_height">48dp</dimen>
+    <dimen name="btn_radius">12dp</dimen>
+
+    <!-- gạch chân input -->
+    <dimen name="divider_thin">1dp</dimen>
+</resources>
